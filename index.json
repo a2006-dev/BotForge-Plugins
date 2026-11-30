@@ -3,24 +3,24 @@
   "updatedAt": "2026-11-30",
   "packages": [
     {
-      "id": "dafeiyu-tts",
-      "name": "大肥鱼 TTS",
+      "id": "group-admin",
+      "name": "群管",
       "version": "1.0.0",
       "author": "a2006-dev",
-      "description": "把文字合成为大肥鱼音色的语音，返回 WAV 路径，可再经 send_to_user 发到会话。",
-      "homepage": "https://licoai.tech",
+      "description": "维护群规则表，对消息文本做命中检查并留痕；受接口限制不能禁言或踢人。",
+      "homepage": "https://github.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS",
       "repo": "https://github.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS",
       "clone": "git clone https://github.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS.git",
       "install": "在 BotForge 里点「安装」直接下载；或克隆后运行 bash build.sh 再导入 dist 下的 .bfpack",
-      "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS/main/dist/dafeiyu-tts-1.0.0.bfpack",
-      "sizeBytes": 3026,
-      "sha256": "fa30f5cba37fed4f9858c4d63e9eb4b789a3a5b8edea2e5dd20c48e313b55f6b",
+      "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS/main/dist/group-admin-1.0.0.bfpack",
+      "sizeBytes": 4290,
+      "sha256": "df508722e2b8ee1fd868dfaef1b19845d614d53f6c3ab2890fa9e041912290fa",
       "tags": [
-        "tts",
-        "语音"
+        "群管",
+        "规则"
       ],
       "permissions": [
-        "network"
+        "storage_write"
       ]
     }
   ]
