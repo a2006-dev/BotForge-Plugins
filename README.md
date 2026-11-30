@@ -12,7 +12,7 @@ BotForge 的「插件市场」页读取本仓库的 [`index.json`](index.json)�
 
 | 插件 | 说明 | 仓库 |
 | --- | --- | --- |
-| 大肥鱼 TTS | 把文字合成为大肥鱼音色的语音 | [BotForge-Plugin-DaFeiYu-TTS](https://github.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS) |
+| 群管 | 维护群规则表，对消息文本做命中检查并留痕；受接口限制不能禁言或踢人 | [BotForge-Plugin-DaFeiYu-TTS](https://github.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS) |
 
 ## 提交新插件
 
