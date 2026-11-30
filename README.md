@@ -1,18 +1,44 @@
-# BotForge Plugins
+# BotForge 插件市场
 
-BotForge 插件市场索引仓库。应用内置地址指向本仓库 main 分支的 index.json。
+BotForge 的插件索引仓库。应用内置地址指向本仓库 `main` 分支的 `index.json`，
+在 App 的「插件 → 市场」里即可浏览与安装。
+
+## 插件一览
+
+| 插件 | ID | 说明 | 常用指令 |
+| --- | --- | --- | --- |
+| 去 AI 味 | `botforge-detone` | 对一段文本打「AI 味」分数并给出人味改写，规则全在本地跑。 | `/查味 <文本>` `/去味 <文本>` |
+| 表情包 | `botforge-meme` | 扫描本地表情包目录建索引，按标签检索、随机取图并避开刚用过的。 | `/表情 标签` `/表情 随机` |
+| 分段发送 | `botforge-split` | 把长文本按句子切段，依次发到当前会话，段间留自然间隔。 | `/分段 <文本>` |
+| 天气 | `botforge-weather` | 查城市当前与未来三天天气，Open-Meteo 直连，不需要密钥。 | `/天气 城市` `/天气 城市 3` |
+| 设备信息 | `botforge-device` | 读机型号、系统版本、CPU 架构、内存与存储、开机时长。 | `/设备` `/设备详情` |
+| 时间 | `botforge-clock` | 读当前日期时间与时区，可算距某时刻还有多久。 | `/现在` `/时差 18:00` `/时间戳` |
+| 位置 | `botforge-locale` | 读当前定位，可反查中文地名或直接给坐标。 | `/位置` `/坐标` |
+
+共 7 个插件，版本均为 1.0.0。
+
+## 安装
+
+1. 打开 BotForge，进入「插件」。
+2. 切到「市场」页签，下拉即可看到上表。
+3. 点插件进详情页，按「安装」下载 `.bfpack` 并导入。
+
+也可以直接下载 `packages/<id>.bfpack` 后从本地导入。安装前应用会校验 `sha256`，
+不匹配则拒绝安装。
+
+## 运行要求
+
+- 插件运行在 App 内置的 proot Linux 环境里，需要先装好终端运行时。
+- `manifest.json` 位于包根，`api` 为 2，`runtime` 为 `proot`。
+- 「设备信息」「时间」「位置」三个插件通过 App 侧的 `device.*` 桥接取真实数据；
+  「位置」还需要系统定位权限，未授权时会如实报错而不是编造。
 
 ## 目录结构
 
-- index.json：市场索引
-- packages/*.bfpack：插件包，zip 格式，包根必须含 manifest.json
-
-## 约定
-
-- manifest.json 位于包根，api 为 2，runtime 为 proot
-- index.json 里的 sizeBytes 与 sha256 必须与 packages 下的实际文件一致
-- 安装前应用会校验哈希，不匹配则拒绝安装
+- `index.json`：市场索引，App 按此渲染列表。
+- `packages/*.bfpack`：插件包，zip 格式，包根必须含 `manifest.json`。
 
 ## 打包
 
-将插件目录压缩为 zip，排除 __pycache__ 与 .pyc，并重新生成 index.json 中对应条目的哈希与大小。
+将插件目录压缩为 zip，排除 `__pycache__` 与 `.pyc`，
+再重新生成 `index.json` 中该条目的 `sizeBytes` 与 `sha256`。
