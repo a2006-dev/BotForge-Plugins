@@ -1,0 +1,24 @@
+{
+  "api": 1,
+  "updatedAt": "2026-11-30",
+  "packages": [
+    {
+      "id": "dafeiyu-tts",
+      "name": "大肥鱼 TTS",
+      "version": "1.0.0",
+      "author": "a2006-dev",
+      "description": "把文字合成为大肥鱼音色的语音，返回 WAV 路径，可再经 send_to_user 发到会话。",
+      "homepage": "https://licoai.tech",
+      "repo": "https://github.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS",
+      "clone": "git clone https://github.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS.git",
+      "install": "克隆后运行 bash build.sh，把生成的 dist/dafeiyu-tts-1.0.0.bfpack 导入 BotForge",
+      "tags": [
+        "tts",
+        "语音"
+      ],
+      "permissions": [
+        "network"
+      ]
+    }
+  ]
+}
