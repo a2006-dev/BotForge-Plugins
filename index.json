@@ -11,7 +11,10 @@
       "homepage": "https://licoai.tech",
       "repo": "https://github.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS",
       "clone": "git clone https://github.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS.git",
-      "install": "克隆后运行 bash build.sh，把生成的 dist/dafeiyu-tts-1.0.0.bfpack 导入 BotForge",
+      "install": "在 BotForge 里点「安装」直接下载；或克隆后运行 bash build.sh 再导入 dist 下的 .bfpack",
+      "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugin-DaFeiYu-TTS/main/dist/dafeiyu-tts-1.0.0.bfpack",
+      "sizeBytes": 3026,
+      "sha256": "fa30f5cba37fed4f9858c4d63e9eb4b789a3a5b8edea2e5dd20c48e313b55f6b",
       "tags": [
         "tts",
         "语音"
