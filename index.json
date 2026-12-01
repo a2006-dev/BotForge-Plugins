@@ -26,7 +26,7 @@
       "homepage": "",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-meme.bfpack",
       "sizeBytes": 6098,
-      "sha256": "afee2d031dc2a90c4adc556cf81000c534bdfe05fbee3bc37c6ac0d0a5af439c",
+      "sha256": "4d037d0452945c37826e7f679fd49645cee8f07de08c2f675f70f3741bd6093f",
       "tags": [
         "表情",
         "表情发",
@@ -48,7 +48,7 @@
       "homepage": "",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-split.bfpack",
       "sizeBytes": 2525,
-      "sha256": "9f522ea14f0267df33f3efb2bae5634d29c0f3d48bbe212c71eb3bfe0640d21c",
+      "sha256": "ae292e0d691adea7f5563220c944002d7ff35c12e7c6174d109f343366aec051",
       "tags": [
         "split",
         "分段"
@@ -82,7 +82,7 @@
       "homepage": "https://github.com/a2006-dev/BotForge-Plugins",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-device.bfpack",
       "sizeBytes": 3228,
-      "sha256": "ad79b5d9ea8018cccb349efb61b98fda512efc0c55e06d0830124d8b38f045a1",
+      "sha256": "36373f6652fb84a01b9f6aac0edbf1a5cbe75911ed475d77e38d79c89cdb97e9",
       "tags": [
         "设备",
         "设备详情"
