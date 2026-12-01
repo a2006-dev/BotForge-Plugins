@@ -76,13 +76,13 @@
     {
       "id": "botforge-device",
       "name": "设备信息",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": "BotForge",
       "description": "读取当前手机的机型、系统版本、CPU 架构、内存与存储占用、开机时长等真实信息，数据来自应用侧而非容器内的虚拟环境。纯 shell 实现，不依赖 python3。",
       "homepage": "https://github.com/a2006-dev/BotForge-Plugins",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-device.bfpack",
-      "sizeBytes": 3228,
-      "sha256": "36373f6652fb84a01b9f6aac0edbf1a5cbe75911ed475d77e38d79c89cdb97e9",
+      "sizeBytes": 3400,
+      "sha256": "3e17eeeb6a349046cb69e541ab1dff9f52676efc8a038aa16136ab12e8500d49",
       "tags": [
         "设备",
         "设备详情"
