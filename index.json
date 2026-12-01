@@ -58,13 +58,13 @@
     {
       "id": "botforge-weather",
       "name": "天气",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "BotForge",
-      "description": "查某个城市现在和未来三天的天气。城市名走 Open-Meteo 的地理编码，天气取同一家，不需要填任何密钥。",
-      "homepage": "",
+      "description": "查某个城市现在和未来三天的天气。城市名走 Open-Meteo 的地理编码，天气取同一家，不需要填任何密钥。纯 shell 实现，不依赖 python。",
+      "homepage": "https://github.com/a2006-dev/BotForge-Plugins",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-weather.bfpack",
-      "sizeBytes": 2774,
-      "sha256": "6a6e518c0c495ad19314e1e328f4b53160bc807f0d6895b399c04b87238af3ea",
+      "sizeBytes": 2449,
+      "sha256": "0d48554d37dd1c6c8cfda5ea42094ebe43617d02c1eff45d4f09998d2bd1c5ae",
       "tags": [
         "weather",
         "天气"
@@ -94,13 +94,13 @@
     {
       "id": "botforge-clock",
       "name": "时间",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "BotForge",
-      "description": "读取当前日期时间、星期与时区，支持计算距离某个时刻还有多久。时间取应用侧系统时钟，不受容器时区影响。",
+      "description": "读取当前日期时间、星期与时区，支持计算距离某个时刻还有多久。时间取应用侧系统时钟，不受容器时区影响。纯 shell 实现，不依赖 python。",
       "homepage": "https://github.com/a2006-dev/BotForge-Plugins",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-clock.bfpack",
-      "sizeBytes": 3183,
-      "sha256": "954804af3ee22296da7ba5c50cfeea2e4e5471e13f6d3e99cc0c3af8d0706f32",
+      "sizeBytes": 3110,
+      "sha256": "d58dfc6fe173b1fff7fef875e390f0da2689561f01c1dc6a929f5f1ee94084f0",
       "tags": [
         "时差",
         "时间戳",
@@ -111,13 +111,13 @@
     {
       "id": "botforge-locale",
       "name": "位置",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "BotForge",
-      "description": "读取手机当前所在位置，可反查成中文地名或直接返回坐标。定位由应用侧获取，需要系统定位权限。",
+      "description": "读取手机当前所在位置，可反查成中文地名或直接返回坐标。定位由应用侧获取，需要系统定位权限。纯 shell 实现，不依赖 python。",
       "homepage": "https://github.com/a2006-dev/BotForge-Plugins",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-locale.bfpack",
-      "sizeBytes": 3028,
-      "sha256": "ba6eb118fa1f31c979b1e859db0abb8da7765b11e621128268ac87a5cbe7bb5e",
+      "sizeBytes": 3041,
+      "sha256": "3795afe23e291b2d743fba738fd0419416a550a23d1c3d38031bf7c8c93d89d9",
       "tags": [
         "位置",
         "坐标"
