@@ -126,6 +126,26 @@
         "network",
         "sensitive_data"
       ]
+    },
+    {
+      "id": "botforge-mood",
+      "name": "心情",
+      "version": "1.0.0",
+      "author": "BotForge",
+      "description": "记录 AI 当前的心情，并按这个心情当场发一张表情包。挑图交给「表情包」插件，复用它的索引、标签与避让逻辑；本插件只存心情并负责发送。",
+      "homepage": "",
+      "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-mood.bfpack",
+      "sizeBytes": 4320,
+      "sha256": "40dd81d559f466f88b8f88bcdb6e88871ac9b041f1dc6cdc3b453271ed4bf0e2",
+      "tags": [
+        "心情",
+        "心情词",
+        "心情状态",
+        "心情记录"
+      ],
+      "permissions": [
+        "storage_read"
+      ]
     }
   ]
 }
