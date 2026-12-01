@@ -20,13 +20,13 @@
     {
       "id": "botforge-meme",
       "name": "表情包",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "BotForge",
-      "description": "本地表情包库：扫描目录建索引、按标签检索、随机取图并避开最近用过的，输出文件名、绝对路径和配文建议。本插件不直接发图，路径交给模型按需调用 send_to_user 发送。",
+      "description": "本地表情包库：扫描目录建索引、按标签检索、随机取图并避开最近用过的，输出文件名、绝对路径和配文建议。纯 shell 实现，不依赖 python3。",
       "homepage": "",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-meme.bfpack",
-      "sizeBytes": 8639,
-      "sha256": "2b705a3c418a45e8a39518fabc6a269c382ba837b5f21bfd35ac3aec7c506586",
+      "sizeBytes": 6098,
+      "sha256": "afee2d031dc2a90c4adc556cf81000c534bdfe05fbee3bc37c6ac0d0a5af439c",
       "tags": [
         "表情",
         "表情发",
@@ -42,13 +42,13 @@
     {
       "id": "botforge-split",
       "name": "分段发送",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "BotForge",
-      "description": "把一段长文本按句子切成若干段，依次发到当前会话，段间留出自然的间隔。没有可用会话时只打印切分结果。",
+      "description": "把一段长文本按句子切成若干段，依次发到当前会话，段间留出自然的间隔。纯 shell 实现，不依赖 python3。",
       "homepage": "",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-split.bfpack",
-      "sizeBytes": 2926,
-      "sha256": "6c29b2002925ae2b7cce6ac1226af2be6163fd7a7abdbf01111d24610e56eb82",
+      "sizeBytes": 2525,
+      "sha256": "9f522ea14f0267df33f3efb2bae5634d29c0f3d48bbe212c71eb3bfe0640d21c",
       "tags": [
         "split",
         "分段"
@@ -76,13 +76,13 @@
     {
       "id": "botforge-device",
       "name": "设备信息",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "BotForge",
-      "description": "读取当前手机的机型、系统版本、CPU 架构、内存与存储占用、开机时长等真实信息，数据来自应用侧而非容器内的虚拟环境。",
+      "description": "读取当前手机的机型、系统版本、CPU 架构、内存与存储占用、开机时长等真实信息，数据来自应用侧而非容器内的虚拟环境。纯 shell 实现，不依赖 python3。",
       "homepage": "https://github.com/a2006-dev/BotForge-Plugins",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-device.bfpack",
-      "sizeBytes": 2783,
-      "sha256": "127a71e04508aac90a2d81f0c9a84ea69561d8029c378da2f121a34f47df15b5",
+      "sizeBytes": 3228,
+      "sha256": "ad79b5d9ea8018cccb349efb61b98fda512efc0c55e06d0830124d8b38f045a1",
       "tags": [
         "设备",
         "设备详情"
