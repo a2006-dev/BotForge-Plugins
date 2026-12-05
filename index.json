@@ -146,6 +146,28 @@
       "permissions": [
         "storage_read"
       ]
+    },
+    {
+      "id": "botforge-guard",
+      "name": "群管·关键词与大模型审核",
+      "version": "1.0.0",
+      "author": "BotForge",
+      "description": "每条群消息自动审核：本地关键词或大模型判定（含图片），命中后按警告次数升级处理——先撤回提示，再禁言，最后踢出。所有规则与文案均可在配置里改。",
+      "homepage": "",
+      "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-guard.bfpack",
+      "sizeBytes": 10319,
+      "sha256": "5e443613d98dfb3acc37c6d6a5ee7c6948c70426c5155760106b5e730f63164a",
+      "tags": [
+        "群管",
+        "审核",
+        "关键词",
+        "违禁词",
+        "禁言",
+        "踢人",
+        "撤回",
+        "大模型"
+      ],
+      "permissions": []
     }
   ]
 }
