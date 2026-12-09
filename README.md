@@ -15,9 +15,10 @@ BotForge 的插件索引仓库。应用内置地址指向本仓库 `main` 分支
 | 设备信息 | `botforge-device` | 1.1.1 | `android_sh` | 私聊 + 群聊 | 读取当前手机的机型、系统版本、CPU 架构、内存与存储占用、开机时长等真实信息，数据来自应用侧而非容器内的虚拟环境。 | `/设备` `/设备详情` |
 | 时间 | `botforge-clock` | 1.1.0 | `proot` | 私聊 + 群聊 | 读取当前日期时间、星期与时区，支持计算距离某个时刻还有多久。时间取应用侧系统时钟，不受容器时区影响。 | `/现在` `/时差 18:00` `/时间戳` |
 | 位置 | `botforge-locale` | 1.1.0 | `proot` | 仅私聊 | 读取手机当前所在位置，可反查成中文地名或直接返回坐标。定位由应用侧获取，需要系统定位权限。 | `/位置` `/坐标` |
-| 群管 | `botforge-guard` | 1.0.0 | `android_sh` | 仅群聊 | 每条群消息自动审核：本地关键词或大模型判定（图片也送审），命中先撤回，按警告次数升级禁言、踢出。关键词、提示词、动作阈值与文案全部可配。需要 1.15.0 及以上。 | `/guard` `/guard-test <文本>` `/guard-reset` |
+| 群管 | `botforge-guard` | 1.1.0 | `android_sh` | 仅群聊 | 每条群消息自动审核：刷屏按窗口计数随机禁言；文本命中本地关键词或大模型判定就撤回，按警告次数升级禁言、踢出。关键词、提示词、阈值与文案全部可配。需要 1.15.0 及以上。 | `/guard` `/guard-test <文本>` `/guard-reset` |
+| 入群欢迎 | `botforge-welcome` | 1.0.0 | `android_sh` | 仅群聊 | 新成员入群时自动发欢迎语并 @ 对方。欢迎词可自定义，写 `{at}` 的位置会换成对新人的 @，不写就自动补在开头；可关闭 @ 或延迟发送。需要 1.16.0 及以上。 | `/welcome` |
 
-共 9 个插件。上表的版本、运行时与各 `manifest.json` 一致，`index.json` 的
+共 10 个插件。上表的版本、运行时与各 `manifest.json` 一致，`index.json` 的
 `sizeBytes` / `sha256` 与本目录下的 `.bfpack` 逐字节对应。
 
 ## 安装
@@ -97,7 +98,7 @@ BotForge 1.15.0 起，`plugin.json` 可以声明 `events`：不是等用户敲�
 
 | 变量 | 内容 |
 | --- | --- |
-| `BF_EVENT` | 事件名，当前只有 `group.message` |
+| `BF_EVENT` | 事件名：`group.message` 或 `group.member.add` |
 | `BF_TEXT` | 消息正文，纯图片消息为空 |
 | `BF_MSG_ID` | 消息 ID；`group.recall` 不传 `message_id` 时默认撤回它 |
 | `BF_GROUP` | 群 openid |

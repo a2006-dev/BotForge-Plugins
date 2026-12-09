@@ -150,22 +150,41 @@
     {
       "id": "botforge-guard",
       "name": "群管·关键词与大模型审核",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "BotForge",
-      "description": "每条群消息自动审核：本地关键词或大模型判定（含图片），命中后按警告次数升级处理——先撤回提示，再禁言，最后踢出。所有规则与文案均可在配置里改。",
+      "description": "每条群消息自动审核：刷屏（窗口内条数超标随机禁言）、关键词或大模型判定（含图片），命中后按警告次数升级处理：先撤回提示，再禁言，最后踢出。所有规则与文案均可在配置里改。",
       "homepage": "",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-guard.bfpack",
-      "sizeBytes": 10319,
-      "sha256": "5e443613d98dfb3acc37c6d6a5ee7c6948c70426c5155760106b5e730f63164a",
+      "sizeBytes": 12715,
+      "sha256": "ebdcf983393d2fac6d54437193d1cf5c96c42278dc3a0c44592b9b049cf436e3",
       "tags": [
         "群管",
         "审核",
         "关键词",
         "违禁词",
         "禁言",
+        "刷屏",
         "踢人",
         "撤回",
         "大模型"
+      ],
+      "permissions": []
+    },
+    {
+      "id": "botforge-welcome",
+      "name": "入群欢迎",
+      "version": "1.0.0",
+      "author": "a2006-dev",
+      "description": "新成员入群时自动发欢迎语并 @ 对方。欢迎词可自定义，写 {at} 的位置会换成对新人的 @，不写就自动补在开头；支持延迟发送与关闭 @。需要 1.16.0 及以上。",
+      "homepage": "https://github.com/a2006-dev/BotForge-Plugins",
+      "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-welcome.bfpack",
+      "sizeBytes": 3267,
+      "sha256": "6dddf83c200fd80836310bbc922d37ca34352da330fc5792c277207b852e5e76",
+      "tags": [
+        "入群",
+        "欢迎",
+        "新人",
+        "@"
       ],
       "permissions": []
     }
