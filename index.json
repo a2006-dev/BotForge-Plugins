@@ -150,13 +150,13 @@
     {
       "id": "botforge-guard",
       "name": "群管·关键词与大模型审核",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "BotForge",
       "description": "每条群消息自动审核：刷屏（窗口内条数超标随机禁言）、关键词或大模型判定（含图片），命中后按警告次数升级处理：先撤回提示，再禁言，最后踢出。所有规则与文案均可在配置里改。",
       "homepage": "",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-guard.bfpack",
-      "sizeBytes": 12725,
-      "sha256": "dd9148621c1e685e38b45bcc3b17960a8bda60b4d6cf63d6215d19a8d1421da2",
+      "sizeBytes": 13229,
+      "sha256": "621ef550265054b1354d8ac1cd47bfbbd08afc8f87fd62c36e7eecdeda569a53",
       "tags": [
         "群管",
         "审核",
