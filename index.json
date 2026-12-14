@@ -15,7 +15,8 @@
         "去味",
         "查味"
       ],
-      "permissions": []
+      "permissions": [],
+      "category": "tool"
     },
     {
       "id": "botforge-meme",
@@ -37,7 +38,8 @@
       ],
       "permissions": [
         "storage_read"
-      ]
+      ],
+      "category": "tool"
     },
     {
       "id": "botforge-split",
@@ -53,7 +55,8 @@
         "split",
         "分段"
       ],
-      "permissions": []
+      "permissions": [],
+      "category": "tool"
     },
     {
       "id": "botforge-weather",
@@ -71,7 +74,8 @@
       ],
       "permissions": [
         "network"
-      ]
+      ],
+      "category": "tool"
     },
     {
       "id": "botforge-device",
@@ -89,7 +93,8 @@
       ],
       "permissions": [
         "sensitive_data"
-      ]
+      ],
+      "category": "tool"
     },
     {
       "id": "botforge-clock",
@@ -106,7 +111,8 @@
         "时间戳",
         "现在"
       ],
-      "permissions": []
+      "permissions": [],
+      "category": "tool"
     },
     {
       "id": "botforge-locale",
@@ -125,7 +131,8 @@
       "permissions": [
         "network",
         "sensitive_data"
-      ]
+      ],
+      "category": "tool"
     },
     {
       "id": "botforge-mood",
@@ -145,18 +152,19 @@
       ],
       "permissions": [
         "storage_read"
-      ]
+      ],
+      "category": "chat"
     },
     {
       "id": "botforge-guard",
       "name": "群管·关键词与大模型审核",
-      "version": "1.2.1",
+      "version": "1.5.0",
       "author": "BotForge",
       "description": "每条群消息自动审核：刷屏（窗口内条数超标随机禁言）、本地违规词库 / 自定义规则 / 大模型判定（含图片），命中后按警告次数升级处理：先撤回提示，再禁言，最后踢出。内置词库可一键关闭，也可写自己的规则；所有文案均可配置。",
       "homepage": "",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-guard.bfpack",
-      "sizeBytes": 19905,
-      "sha256": "1f9f0d026fa799d4a5f4d282a78591733ad7126ed01cb3d0354e5e2943b50d5b",
+      "sizeBytes": 18797,
+      "sha256": "d29522842a286bb6d56df871e002b0ae2bb5e3122cd2c72b40743063d124d731",
       "tags": [
         "群管",
         "审核",
@@ -170,25 +178,27 @@
       ],
       "permissions": [
         "sensitive_data"
-      ]
+      ],
+      "category": "tool"
     },
     {
       "id": "botforge-welcome",
       "name": "入群欢迎",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "author": "a2006-dev",
       "description": "新成员入群时自动发欢迎语并 @ 对方。欢迎词可自定义，写 {at} 的位置会换成对新人的 @，不写就自动补在开头；支持延迟发送与关闭 @。需要 1.16.0 及以上。",
       "homepage": "https://github.com/a2006-dev/BotForge-Plugins",
       "download": "https://raw.githubusercontent.com/a2006-dev/BotForge-Plugins/main/packages/botforge-welcome.bfpack",
-      "sizeBytes": 3267,
-      "sha256": "6dddf83c200fd80836310bbc922d37ca34352da330fc5792c277207b852e5e76",
+      "sizeBytes": 3211,
+      "sha256": "95932635d2a243426c816164d37e6e7d88604be16a5e649973137d074d10e627",
       "tags": [
         "入群",
         "欢迎",
         "新人",
         "@"
       ],
-      "permissions": []
+      "permissions": [],
+      "category": "chat"
     }
   ]
 }
